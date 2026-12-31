@@ -1,0 +1,34 @@
+s=1 l=1 m=0 mu=+i w=-0.85832: div,trace,Lie err(+),(-): ['1.22e-26', '0', '1.84e-25', '1.84e-25']
+s=1 l=1 m=0 mu=-i w=-2.4102: div,trace,Lie err(+),(-): ['9.19e-27', '0', '1.5e-25', '1.5e-25']
+s=1 l=1 m=1 mu=+i w=5.9608: div,trace,Lie err(+),(-): ['1.39e-25', '0', '3.59e-26', '5.57']
+s=1 l=1 m=1 mu=-i w=-1.6445: div,trace,Lie err(+),(-): ['5.02e-27', '0', '3.18e-26', '2.0']
+s=1 l=2 m=1 mu=+i w=3.0427: div,trace,Lie err(+),(-): ['1.5e-26', '0', '7.01e-27', '0.362']
+s=1 l=2 m=1 mu=-i w=-2.7209: div,trace,Lie err(+),(-): ['1.83e-26', '0', '2.07e-26', '0.0632']
+s=1 l=3 m=2 mu=+i w=3.4272: div,trace,Lie err(+),(-): ['3.7e-26', '0', '2.34e-26', '1.36']
+s=1 l=3 m=2 mu=-i w=5.4203: div,trace,Lie err(+),(-): ['2.18e-25', '0', '6.26e-26', '1.45']
+s=2 l=2 m=0 mu=+i w=5.6893: div,trace,Lie err(+),(-): ['1.84e-25', '3.92e-41', '2.2e-26', '2.2e-26']
+s=2 l=2 m=0 mu=-i w=0.4728: div,trace,Lie err(+),(-): ['4.48e-26', '2.86e-41', '4.32e-26', '4.32e-26']
+s=2 l=2 m=1 mu=+i w=3.1378: div,trace,Lie err(+),(-): ['4.05e-26', '2.34e-41', '8.57e-27', '0.335']
+s=2 l=2 m=1 mu=-i w=-1.5321: div,trace,Lie err(+),(-): ['2.55e-26', '4.82e-41', '1.61e-26', '1.29']
+s=2 l=2 m=2 mu=+i w=3.4244: div,trace,Lie err(+),(-): ['4.68e-26', '3.15e-41', '7.34e-27', '1.97']
+s=2 l=2 m=2 mu=-i w=-2.4289: div,trace,Lie err(+),(-): ['9.96e-27', '1.94e-41', '3.21e-26', '2.27']
+s=2 l=3 m=1 mu=+i w=0.69416: div,trace,Lie err(+),(-): ['1.26e-25', '2.22e-41', '6.25e-26', '0.345']
+s=2 l=3 m=1 mu=-i w=-2.6023: div,trace,Lie err(+),(-): ['1.61e-25', '5.66e-41', '2.13e-25', '0.0617']
+s=2 l=3 m=2 mu=+i w=4.9281: div,trace,Lie err(+),(-): ['1.67e-25', '1.29e-41', '2.32e-26', '0.497']
+s=2 l=3 m=2 mu=-i w=-2.3073: div,trace,Lie err(+),(-): ['7.83e-26', '1.08e-41', '1.04e-25', '0.765']
+s=2 l=4 m=3 mu=+i w=2.4942: div,trace,Lie err(+),(-): ['2.33e-25', '6.83e-42', '1.34e-25', '1.91']
+s=2 l=4 m=3 mu=-i w=5.6279: div,trace,Lie err(+),(-): ['2.25e-25', '3.52e-41', '2.22e-26', '0.573']
+s=2 l=5 m=2 mu=+i w=2.795: div,trace,Lie err(+),(-): ['3.62e-25', '2.15e-41', '6.57e-26', '0.52']
+s=2 l=5 m=2 mu=-i w=1.5632: div,trace,Lie err(+),(-): ['4.05e-25', '8.04e-42', '4.32e-26', '0.33']
+boundary s,l,m (1, 1, 1) (a,b') ('1.0', '0.0') sing.values ['1.88', '0.923', '0.0', '0.0'] |M n| on solutions of (1.3): 0.0
+boundary s,l,m (1, 1, 1) (a,b') ('0.0', '1.0') sing.values ['1.88', '0.923', '0.0', '0.0'] |M n| on solutions of (1.3): 0.0
+boundary s,l,m (1, 1, 1) (a,b') ('0.6', '-1.7') sing.values ['3.38', '1.66', '1.47e-41', '1.09e-41'] |M n| on solutions of (1.3): 2.83e-41
+boundary s,l,m (1, 3, 2) (a,b') ('1.0', '0.0') sing.values ['8.63', '2.04', '1.79e-43', '1.71e-86'] |M n| on solutions of (1.3): 0.0
+boundary s,l,m (1, 3, 2) (a,b') ('0.0', '1.0') sing.values ['8.63', '2.04', '0.0', '0.0'] |M n| on solutions of (1.3): 0.0
+boundary s,l,m (1, 3, 2) (a,b') ('0.6', '-1.7') sing.values ['15.6', '3.67', '1.67e-40', '1.8e-41'] |M n| on solutions of (1.3): 1.17e-40
+boundary s,l,m (2, 2, 1) (a,b') ('1.0', '0.0') sing.values ['2.75', '1.16', '0.0', '0.0'] |M n| on solutions of (1.3): 0.0
+boundary s,l,m (2, 2, 1) (a,b') ('0.0', '1.0') sing.values ['2.75', '1.16', '0.0', '0.0'] |M n| on solutions of (1.3): 0.0
+boundary s,l,m (2, 2, 1) (a,b') ('0.6', '-1.7') sing.values ['4.95', '2.1', '2.16e-41', '1.0e-41'] |M n| on solutions of (1.3): 3.04e-41
+boundary s,l,m (2, 4, 3) (a,b') ('1.0', '0.0') sing.values ['62.9', '13.8', '7.43e-41', '4.94e-43'] |M n| on solutions of (1.3): 5.07e-43
+boundary s,l,m (2, 4, 3) (a,b') ('0.0', '1.0') sing.values ['62.9', '13.8', '4.91e-43', '0.0'] |M n| on solutions of (1.3): 5.07e-43
+boundary s,l,m (2, 4, 3) (a,b') ('0.6', '-1.7') sing.values ['113.0', '24.8', '1.16e-39', '2.0e-40'] |M n| on solutions of (1.3): 9.11e-40

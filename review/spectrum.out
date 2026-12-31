@@ -1,0 +1,18 @@
+1 E=R2,j max off-diag Q 2.9e-05 spectrum [0.1443 1.6572 3.5011 4.0956 5.5763] dist of w+1 to spectrum [0.513 0.844 0.406 0.481 0.409]
+1 E=R2,j=0 max off-diag Q 3.6e-05 spectrum [0.1325 1.5223 3.7295 3.8597 5.8281] dist of w+1 to spectrum [0.39  1.    0.87  0.968 0.917]
+1 E=line max off-diag Q 3.0e-05 spectrum [0.8716 3.     3.7659 5.     5.8516] dist of w+1 to spectrum [1.    0.234 0.234 0.148 0.148]
+2 E=R2,j max off-diag Q 2.4e-05 spectrum [3.4842 4.2551 5.5174 6.307  7.5375] dist of w+1 to spectrum [0.229 0.262 0.21  0.231 0.207]
+2 E=R2,j=0 max off-diag Q 5.4e-05 spectrum [0.0554 0.9285 4.6361 4.6566 6.7556] dist of w+1 to spectrum [0.127 1.    0.979 1.    0.985]
+2 E=line max off-diag Q 5.4e-05 spectrum [0.1267 4.     4.6364 6.     6.7558] dist of w+1 to spectrum [1.    0.364 0.364 0.244 0.244]
+3 E=R2,j max off-diag Q 3.5e-05 spectrum [4.118  5.2779 6.286  7.3493 8.3419] dist of w+1 to spectrum [0.16  0.008 0.063 0.007 0.044]
+3 E=R2,j=0 max off-diag Q 7.3e-05 spectrum [0.0504 0.3451 5.5686 5.5702 7.698 ] dist of w+1 to spectrum [0.705 1.    0.998 1.    0.999]
+3 E=line max off-diag Q 7.1e-05 spectrum [0.8175 5.     5.5776 7.     7.7051] dist of w+1 to spectrum [1.    0.422 0.422 0.295 0.295]
+--- naive gyroscopic R'=±wR (T=0,sigma=1): m(w)m(w+1) should be L-w(w+1); chain mismatch
+l 0 roots [0.5 1.5 2.5 3.5 4.5 5.5] closure defect [0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0. 0.]
+l 1 roots [1.16021 2.55278 3.47248 4.516   5.48926 6.50761] closure defect [0.39258 0.08031 0.04352 0.02674 0.01835 0.01332 0.01015 0.00798 0.00645
+ 0.00532 0.00446 0.00379]
+l 2 roots [3.59122 4.4448  5.53392 6.4758  7.51767 8.48627] closure defect [0.14642 0.08912 0.05812 0.04188 0.03141 0.02459 0.01973 0.01623 0.01357
+ 0.01153 0.00991 0.00861]
+--- best fit over (t1,t2,sigma,w0) of a w0+n chain, n<N : max |det|/w^2
+l 1 best defect 0.4134 at [-0.037 -0.114  0.977  0.498]
+l 2 best defect 0.996 at [-0.263 -0.127  0.946  0.496]
